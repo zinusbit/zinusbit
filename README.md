@@ -1,8 +1,16 @@
-&#x20;\<div align="center">   \<img src="[https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=6,11,20&height=220&section=header&text=Zildjian%20Santos&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=systems%20%7C%20embedded%20%7C%20software%20development&descSize=17&descAlignY=60](https://capsule-render.vercel.app/api?type=venom\&color=gradient\&customColorList=6,11,20\&height=220\&section=header\&text=Zildjian%20Santos\&fontSize=52\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=38\&desc=systems%20%7C%20embedded%20%7C%20software%20development\&descSize=17\&descAlignY=60)" width="100%" />
+ <div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=6,11,20&height=220&section=header&text=Zildjian%20Santos&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=systems%20%7C%20embedded%20%7C%20software%20development&descSize=17&descAlignY=60" width="100%" />
 
-&#x20; \<h3>Student Developer | Systems & Embedded Engineering Enthusiast\</h3>
+  <h3>Student Developer | Systems & Embedded Engineering Enthusiast</h3>
 
-&#x20; \<p>     \<a href="[https://github.com/zinusbit](https://github.com/zinusbit)">       \<img src="[https://img.shields.io/badge/GitHub-zinusbit-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-zinusbit-181717?style=for-the-badge\&logo=github)" />     \</a>     \<img src="[https://img.shields.io/badge/Location-Batangas%2C%20Philippines-blue?style=for-the-badge](https://img.shields.io/badge/Location-Batangas%2C%20Philippines-blue?style=for-the-badge)" />     \<img src="[https://img.shields.io/badge/Availability-Remote%20%7C%20Part--time-00c853?style=for-the-badge](https://img.shields.io/badge/Availability-Remote%20%7C%20Part--time-00c853?style=for-the-badge)" />   \</p> \</div>
+  <p>
+    <a href="https://github.com/zinusbit">
+      <img src="https://img.shields.io/badge/GitHub-zinusbit-181717?style=for-the-badge&logo=github" />
+    </a>
+    <img src="https://img.shields.io/badge/Location-Batangas%2C%20Philippines-blue?style=for-the-badge" />
+    <img src="https://img.shields.io/badge/Availability-Remote%20%7C%20Part--time-00c853?style=for-the-badge" />
+  </p>
+</div>
 
 ---
 
