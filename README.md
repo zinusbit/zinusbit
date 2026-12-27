@@ -7,7 +7,7 @@
     <a href="https://github.com/zinusbit">
       <img src="https://img.shields.io/badge/GitHub-zinusbit-181717?style=for-the-badge&logo=github" />
     </a>
-    <img src="https://img.shields.io/badge/Location-Batangas%2C%20Philippines-blue?style=for-the-badge" />
+    <img src="https://img.shields.io/badge/Location-Pasig%2C%20Philippines-blue?style=for-the-badge" />
     <img src="https://img.shields.io/badge/Availability-Remote%20%7C%20Part--time-00c853?style=for-the-badge" />
   </p>
 </div>
@@ -29,7 +29,7 @@ name       : Zildjian Santos
 handle     : @zinusbit
 role       : student developer
 interests  : systems, embedded, software engineering
-environment: Linux
+environment: Arch Linux
 languages  : C, C++, Python, JavaScript, Bash
 hardware   : RP2040, ESP8266, SBCs
 status     : learning, building, contributing
@@ -120,8 +120,8 @@ A custom communication protocol exploring binary data representation, TCP commun
 
 | Category          | Tools / Technologies        |
 | ----------------- | --------------------------- |
-| Operating Systems | Linux, Fedora, Arch, Alpine |
-| Editors           | Neovim                      |
+| Operating Systems | Linux, Arch, Alpine         |
+| Editors           | Neovim, VSCodium            |
 | Version Control   | Git, GitHub                 |
 | Virtualization    | QEMU                        |
 | Containers        | Docker                      |
@@ -144,16 +144,6 @@ I'm interested in opportunities where I can apply my technical skills, learn fro
 - Embedded systems development
 - Technical documentation
 
-**Availability:**
-
-- Remote opportunities
-- Part-time or project-based arrangements
-- Approximately 1–2 hours per day outside school hours
-
-I'm currently a student and a minor, so any formal employment or internship arrangement would need to accommodate applicable age requirements and involve my parent or guardian where necessary.
-
-I'm open to learning new technologies and working with development teams.
-
 ---
 
 ## `> contact`
@@ -166,7 +156,7 @@ I'm open to learning new technologies and working with development teams.
 
 </div>
 
-For professional inquiries, collaboration, or project opportunities, feel free to reach out through GitHub.
+For professional inquiries, collaboration, or project opportunities, feel free to reach out through my Github.
 
 ---
 
