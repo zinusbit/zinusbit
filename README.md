@@ -158,13 +158,13 @@ I'm open to learning new technologies and working with development teams.
 
 ## `> contact`
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://github.com/zinusbit](https://github.com/zinusbit)">
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-zinusbit-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-zinusbit-181717?style=for-the-badge\&logo=github)" />
-\</a>
+<a href="[https://github.com/zinusbit](https://github.com/zinusbit)">
+<img src="[https://img.shields.io/badge/GitHub-zinusbit-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-zinusbit-181717?style=for-the-badge\&logo=github)" />
+</a>
 
-\</div>
+</div>
 
 For professional inquiries, collaboration, or project opportunities, feel free to reach out through GitHub.
 
