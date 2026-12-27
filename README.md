@@ -41,7 +41,7 @@ status     : learning, building, contributing
 
 ### Programming
 
-\<img src="[https://skillicons.dev/icons?i=c,cpp,python,js,html,css,bash](https://skillicons.dev/icons?i=c,cpp,python,js,html,css,bash)" />
+<img src="[https://skillicons.dev/icons?i=c,cpp,python,js,html,css,bash](https://skillicons.dev/icons?i=c,cpp,python,js,html,css,bash)" />
 
 - C and C++ programming
 - Python scripting and automation
@@ -51,7 +51,7 @@ status     : learning, building, contributing
 
 ### Linux & Systems Development
 
-\<img src="[https://skillicons.dev/icons?i=linux,arch,fedora,docker,git,neovim](https://skillicons.dev/icons?i=linux,arch,fedora,docker,git,neovim)" />
+<img src="[https://skillicons.dev/icons?i=linux,arch,fedora,docker,git,neovim](https://skillicons.dev/icons?i=linux,arch,fedora,docker,git,neovim)" />
 
 - Linux administration and configuration
 - Linux system internals
@@ -62,7 +62,7 @@ status     : learning, building, contributing
 
 ### Embedded Systems & Hardware
 
-\<img src="[https://skillicons.dev/icons?i=raspberrypi,arduino,kicad](https://skillicons.dev/icons?i=raspberrypi,arduino,kicad)" />
+<img src="[https://skillicons.dev/icons?i=raspberrypi,arduino,kicad](https://skillicons.dev/icons?i=raspberrypi,arduino,kicad)" />
 
 - RP2040 and ESP8266 development
 - UART, SPI, and I2C communication
@@ -84,17 +84,17 @@ status     : learning, building, contributing
 
 ### 1. Luckfox Cyberdeck
 
-\<a href="[https://github.com/zinusbit/Luckfox-Cyber-Deck](https://github.com/zinusbit/Luckfox-Cyber-Deck)">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=zinusbit&repo=Luckfox-Cyber-Deck&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f0ff&icon_color=ff2e97&text_color=c9d1d9](https://github-readme-stats.vercel.app/api/pin/?username=zinusbit\&repo=Luckfox-Cyber-Deck\&theme=tokyonight\&hide_border=true\&bg_color=0d1117\&title_color=00f0ff\&icon_color=ff2e97\&text_color=c9d1d9)" />
-\</a>
+<a href="[https://github.com/zinusbit/Luckfox-Cyber-Deck](https://github.com/zinusbit/Luckfox-Cyber-Deck)">
+<img src="[https://github-readme-stats.vercel.app/api/pin/?username=zinusbit&repo=Luckfox-Cyber-Deck&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f0ff&icon_color=ff2e97&text_color=c9d1d9](https://github-readme-stats.vercel.app/api/pin/?username=zinusbit\&repo=Luckfox-Cyber-Deck\&theme=tokyonight\&hide_border=true\&bg_color=0d1117\&title_color=00f0ff\&icon_color=ff2e97\&text_color=c9d1d9)" />
+</a>
 
 A hardware-focused portable computing project exploring embedded Linux, microcontrollers, displays, and peripheral integration.
 
 ### 2. Text Transfer Protocol (TTP)
 
-\<a href="[https://github.com/zinusbit/Text-Transfer-Protocol](https://github.com/zinusbit/Text-Transfer-Protocol)">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=zinusbit&repo=Text-Transfer-Protocol&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f0ff&icon_color=ff2e97&text_color=c9d1d9](https://github-readme-stats.vercel.app/api/pin/?username=zinusbit\&repo=Text-Transfer-Protocol\&theme=tokyonight\&hide_border=true\&bg_color=0d1117\&title_color=00f0ff\&icon_color=ff2e97\&text_color=c9d1d9)" />
-\</a>
+<a href="[https://github.com/zinusbit/Text-Transfer-Protocol](https://github.com/zinusbit/Text-Transfer-Protocol)">
+<img src="[https://github-readme-stats.vercel.app/api/pin/?username=zinusbit&repo=Text-Transfer-Protocol&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f0ff&icon_color=ff2e97&text_color=c9d1d9](https://github-readme-stats.vercel.app/api/pin/?username=zinusbit\&repo=Text-Transfer-Protocol\&theme=tokyonight\&hide_border=true\&bg_color=0d1117\&title_color=00f0ff\&icon_color=ff2e97\&text_color=c9d1d9)" />
+</a>
 
 A custom communication protocol exploring binary data representation, TCP communication, structured packets, and CRC-based error detection.
 
@@ -170,9 +170,9 @@ For professional inquiries, collaboration, or project opportunities, feel free t
 
 ---
 
-\<div align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&customColorList=6,11,20\&height=100\&section=footer)" />
+<div align="center">
+<img src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&customColorList=6,11,20\&height=100\&section=footer)" />
 
 *Understand the system. Build the system.*
 
-\</div>
+</div>
